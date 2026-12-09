@@ -52,9 +52,9 @@
     },
     {
       "time": "14:30",
-      "available": 6,
+      "available": 4,
       "max": 6,
-      "reserved": 0
+      "reserved": 2
     },
     {
       "time": "15:00",
@@ -2445,5 +2445,5 @@
       "reserved": 15
     }
   ],
-  "_exported_at": "2026-12-09T09:39:20.282771"
+  "_exported_at": "2026-12-09T11:19:03.744443"
 }
