@@ -191,6 +191,38 @@
       "reserved": 0
     }
   ],
+  "2026-12-23": [
+    {
+      "time": "13:00",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    },
+    {
+      "time": "13:30",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    },
+    {
+      "time": "14:00",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    },
+    {
+      "time": "14:30",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    },
+    {
+      "time": "15:00",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    }
+  ],
   "2026-10-17": [
     {
       "time": "10:30",
@@ -2405,5 +2437,5 @@
       "reserved": 15
     }
   ],
-  "_exported_at": "2026-12-08T23:14:04.627946"
+  "_exported_at": "2026-12-09T01:01:59.163998"
 }
