@@ -1,68 +1,4 @@
 {
-  "2026-12-24": [
-    {
-      "time": "13:00",
-      "available": 6,
-      "max": 6,
-      "reserved": 0
-    },
-    {
-      "time": "13:30",
-      "available": 6,
-      "max": 6,
-      "reserved": 0
-    },
-    {
-      "time": "14:00",
-      "available": 6,
-      "max": 6,
-      "reserved": 0
-    },
-    {
-      "time": "14:30",
-      "available": 1,
-      "max": 6,
-      "reserved": 5
-    },
-    {
-      "time": "15:00",
-      "available": 6,
-      "max": 6,
-      "reserved": 0
-    }
-  ],
-  "2026-12-25": [
-    {
-      "time": "13:00",
-      "available": 6,
-      "max": 6,
-      "reserved": 0
-    },
-    {
-      "time": "13:30",
-      "available": 6,
-      "max": 6,
-      "reserved": 0
-    },
-    {
-      "time": "14:00",
-      "available": 6,
-      "max": 6,
-      "reserved": 0
-    },
-    {
-      "time": "14:30",
-      "available": 6,
-      "max": 6,
-      "reserved": 0
-    },
-    {
-      "time": "15:00",
-      "available": 6,
-      "max": 6,
-      "reserved": 0
-    }
-  ],
   "2026-12-26": [
     {
       "time": "13:00",
@@ -90,9 +26,9 @@
     },
     {
       "time": "15:00",
-      "available": 6,
+      "available": 4,
       "max": 6,
-      "reserved": 0
+      "reserved": 2
     }
   ],
   "2026-12-27": [
@@ -116,9 +52,9 @@
     },
     {
       "time": "14:30",
-      "available": 6,
+      "available": 4,
       "max": 6,
-      "reserved": 0
+      "reserved": 2
     },
     {
       "time": "15:00",
@@ -130,9 +66,9 @@
   "2026-12-28": [
     {
       "time": "13:00",
-      "available": 4,
+      "available": 2,
       "max": 6,
-      "reserved": 2
+      "reserved": 4
     },
     {
       "time": "13:30",
@@ -194,9 +130,9 @@
   "2026-12-30": [
     {
       "time": "13:00",
-      "available": 6,
+      "available": 4,
       "max": 6,
-      "reserved": 0
+      "reserved": 2
     },
     {
       "time": "13:30",
@@ -343,6 +279,70 @@
       "available": 6,
       "max": 6,
       "reserved": 0
+    },
+    {
+      "time": "15:00",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    }
+  ],
+  "2026-12-25": [
+    {
+      "time": "13:00",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    },
+    {
+      "time": "13:30",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    },
+    {
+      "time": "14:00",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    },
+    {
+      "time": "14:30",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    },
+    {
+      "time": "15:00",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    }
+  ],
+  "2026-12-24": [
+    {
+      "time": "13:00",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    },
+    {
+      "time": "13:30",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    },
+    {
+      "time": "14:00",
+      "available": 6,
+      "max": 6,
+      "reserved": 0
+    },
+    {
+      "time": "14:30",
+      "available": 1,
+      "max": 6,
+      "reserved": 5
     },
     {
       "time": "15:00",
@@ -2797,5 +2797,5 @@
       "reserved": 15
     }
   ],
-  "_exported_at": "2026-12-23T23:33:32.764626"
+  "_exported_at": "2026-12-25T21:25:04.452576"
 }
